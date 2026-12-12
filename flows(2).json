@@ -1,0 +1,31 @@
+[
+    {
+        "id": "9b04241b54340e52",
+        "type": "ui_template",
+        "z": "a46340db92d15ba9",
+        "group": "",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<style>\nbody, md-toolbar {\nbackground-color: #ccc1d7 !important;\n}\n.nr-dashboard-cardtitle {\ntext-align: center;\npadding-left: 0;\n}\n\n</style>    ",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "global",
+        "className": "",
+        "x": 1080,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "40a326ececeecb5c",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]
